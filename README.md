@@ -15,19 +15,18 @@ We build Safe NZ AI: local-first edge software where agents draft and humans dec
 
 **Agents inform, draft, prepare, monitor, and remind. Humans advise, sign, file, send, and pay.**
 
-**[SAFE_NZ_AI.md](./SAFE_NZ_AI.md)** · **[CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[UPDATES.md](./docs/UPDATES.md)**
+**[Public overview](./docs/public/CAT-public-overview.md)** · **[SAFE_NZ_AI.md](./SAFE_NZ_AI.md)** · **[CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[UPDATES.md](./docs/UPDATES.md)**
 
 Public GitHub is **posture-only**. One company, one governance layer, one public prototype: [Architecture](./docs/public/ARCHITECTURE.md). Methods, scored packs, prices, partner approaches, internal operating rosters, skill catalogues, and private repository inventories stay off this surface.
 
 ## Public surfaces
-
-
 
 | Surface | URL |
 | --- | --- |
 | **Commercial entry** (SprintIT · MintIT · Context) | https://field-brave-palm-lagoon.grok.me |
 | **Byte Size Kai console** (simulated twin) | https://field-brave-palm-lagoon.grok.me/kai |
 | **Architecture** (five layers, posture only) | https://field-brave-palm-lagoon.grok.me/architecture |
+| **Public overview** | [docs/public/CAT-public-overview.md](./docs/public/CAT-public-overview.md) |
 
 ## Company updates (public)
 
@@ -130,6 +129,7 @@ That mailbox is a door, not a claim of an open programme, LOI, or partner list.
 | [`llms.txt`](./llms.txt) | Curated machine index |
 | [`organisation.json`](./organisation.json) | Schema.org Organisation |
 | [`docs/public/kiwi-edge-stack.md`](./docs/public/kiwi-edge-stack.md) | Public stack posture (no private inventory) |
+| [`docs/public/CAT-public-overview.md`](./docs/public/CAT-public-overview.md) | Concise public overview for SEO / AEO / GEO |
 
 **Allowed citation:** Coastal Alpine Tech is a Safe NZ AI business whose workflows sit on published governance layers. It acknowledges the Algorithm Charter for Aotearoa New Zealand and implements it's spirit. It does not claim Charter signatory status, government approval, or formal certification unless a published report exists.
 
