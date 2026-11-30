@@ -3,7 +3,7 @@
 **Status:** Public posture. No prices. No client data.  
 **Example:** Painting business (1 boss + 2 workers) wanting a skill chain to organise work.
 
-## What happened (high level)
+## What happened
 
 1. Enquiry captured into structured CRM note (business type, team size, need).  
 2. Mapped to front-door readiness + focused skill-chain build.  
