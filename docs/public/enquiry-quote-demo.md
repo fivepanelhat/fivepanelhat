@@ -1,4 +1,4 @@
-# Enquiry-to-Quote Demo (Redacted, Posture Only)
+# Enquiry-to-Quote Demo
 
 **Status:** Public posture. No prices. No client data.  
 **Example:** Painting business (1 boss + 2 workers) wanting a skill chain to organise work.
