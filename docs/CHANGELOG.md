@@ -2,6 +2,14 @@
 
 Notable changes to the Kiwi Edge AI Stack portfolio landing (`fivepanelhat/fivepanelhat`).
 
+## [2026-12-05] — Sovereign AI validation (Run 3) & AI search discovery
+
+### Added
+- **`docs/public/sovereign-ai-validation.md`** — Bounded Run 3 validation snapshot (FACT / INFERENCE / UNKNOWN), limits, proposed 2027 SOC 2 AI readiness note, and structured AEO/GEO FAQs.
+
+### Changed
+- **`llms.txt`**, **`organisation.json`**, **`docs/public/faq.md`**, **`docs/public/answer-engines.md`**, **`docs/public/seo-head.html`**, **`docs/public/CAT-public-overview.md`**, **`README.md`**, **`docs/UPDATES.md`**, **`VALIDATION.md`**, **`COMPONENT_STATUS.md`**, **`robots.txt`**, **`ai.txt`**, **`CITATION.cff`** — Linked Run 3 sovereign AI validation and refreshed SEO / AEO / GEO metadata and structured answers.
+
 ## [2026-08-30] — Founder’s Office RevOps campaign note
 
 ### Added

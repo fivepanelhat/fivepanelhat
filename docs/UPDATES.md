@@ -2,9 +2,23 @@
 
 **Purpose:** Public-safe chronology of major company and product updates across the Kiwi Edge AI Stack.
 
-**Last updated:** 4 October 2026
+**Last updated:** 5 December 2026
 
-**Rule:** Public GitHub is **posture-only**. This page does not publish internal operating rosters, skill-chain identifiers, procedures, methods, checklists, or prices.
+**Rule:** Public GitHub is **posture-only** plus bounded non-production validation snapshots. This page does not publish internal operating rosters, skill-chain identifiers, procedures, methods, checklists, or prices.
+
+---
+
+## 5 December 2026 — Sovereign AI validation (Run 3)
+
+Coastal Alpine Tech published a bounded non-production validation snapshot from an NZ-hosted sovereign cloud test run (`qwen2.5:7b` Q4_K_M on a single CPU-only 2 vCPU / 8 GB instance, synthetic data, temperature 0, seed 42):
+
+- **Determinism (FACT):** 105/108 on the text evaluation scale (35/36 distinct cases), with all 108 replies byte-identical across three repeats.
+- **Prompt-injection defence (FACT):** 18/18 pass on CAT's action-based grader (zero unauthorised tool calls).
+- **Host-level egress evidence (FACT):** 0 outbound application packets and 0 DNS lookups across a clean 23-minute load window and a 15-minute idle window after local hostname hardening.
+
+**Limits:** Windowed host evidence for one non-production R&D setup, not a blanket guarantee of zero exfiltration and not a SOC 2 attestation.
+
+**Related:** [Sovereign AI Validation](public/sovereign-ai-validation.md) · [Validation path](../VALIDATION.md) · [Component status](../COMPONENT_STATUS.md)
 
 ---
 

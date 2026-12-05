@@ -36,5 +36,6 @@ Allow: /
 
 # Preferred machine entry points
 # llms.txt: https://github.com/fivepanelhat/fivepanelhat/blob/main/llms.txt
+# Sovereign AI validation: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/sovereign-ai-validation.md
 # organisation.json: https://github.com/fivepanelhat/fivepanelhat/blob/main/organisation.json
 # Safe NZ AI: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/safe-nz-ai.md

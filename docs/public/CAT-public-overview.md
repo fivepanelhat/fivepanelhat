@@ -14,6 +14,10 @@ Three pillars:
 - **Skill chains** — ordered, versioned workflows that keep evidence at each step.
 - **Agentic architecture** — multi-agent setups designed with human sign-off gates. Agents do the legwork; your people stay in charge.
 
+### Sovereign AI validation (New Zealand)
+
+Coastal Alpine Tech validates fail-closed agent runtimes on New Zealand-hosted infrastructure using deterministic test harnesses (fixed temperature and seed, repeated runs, action-based prompt-injection grading, and host packet-capture windows). Every public figure is bounded and labelled **FACT**, **INFERENCE**, or **UNKNOWN**. See [Sovereign AI Validation](./sovereign-ai-validation.md).
+
 ## Front door
 
 Start with a SprintIT readiness diagnostic. It maps how your business currently uses AI and produces a prioritised next-step pack. You review every output before acting on it.

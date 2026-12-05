@@ -15,7 +15,7 @@ We build Safe NZ AI: local-first edge software where agents draft and humans dec
 
 **Agents inform, draft, prepare, monitor, and remind. Humans advise, sign, file, send, and pay.**
 
-**[Public overview](./docs/public/CAT-public-overview.md)** · **[Enquiry-to-quote demo](./docs/public/enquiry-quote-demo.md)** · **[SAFE_NZ_AI.md](./SAFE_NZ_AI.md)** · **[CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[UPDATES.md](./docs/UPDATES.md)**
+**[Public overview](./docs/public/CAT-public-overview.md)** · **[Sovereign AI validation](./docs/public/sovereign-ai-validation.md)** · **[Enquiry-to-quote demo](./docs/public/enquiry-quote-demo.md)** · **[SAFE_NZ_AI.md](./SAFE_NZ_AI.md)** · **[CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[UPDATES.md](./docs/UPDATES.md)**
 
 Public GitHub is **posture-only**. One company, one governance layer, one public prototype: [Architecture](./docs/public/ARCHITECTURE.md). Methods, scored packs, prices, partner approaches, internal operating rosters, skill catalogues, and private repository inventories stay off this surface.
 
@@ -27,12 +27,14 @@ Public GitHub is **posture-only**. One company, one governance layer, one public
 | **Byte Size Kai console** (simulated twin) | https://field-brave-palm-lagoon.grok.me/kai |
 | **Architecture** (five layers, posture only) | https://field-brave-palm-lagoon.grok.me/architecture |
 | **Public overview** | [docs/public/CAT-public-overview.md](./docs/public/CAT-public-overview.md) |
+| **Sovereign AI validation (Run 3)** | [docs/public/sovereign-ai-validation.md](./docs/public/sovereign-ai-validation.md) |
 | **Enquiry-to-quote demo** | [docs/public/enquiry-quote-demo.md](./docs/public/enquiry-quote-demo.md) |
 
 ## Company updates (public)
 
 | Update | Link |
 |--------|------|
+| Sovereign AI validation — Run 3 (5 Dec 2026) | [docs/UPDATES.md](./docs/UPDATES.md#5-december-2026--sovereign-ai-validation-run-3) · [sovereign-ai-validation](./docs/public/sovereign-ai-validation.md) |
 | Evidence ledger posture (4 Oct 2026) | [docs/UPDATES.md](./docs/UPDATES.md#4-october-2026--evidence-ledger-posture) · [harness](./docs/public/harness.md) |
 | Skills count posture (1 Oct 2026) | [docs/UPDATES.md](./docs/UPDATES.md#1-october-2026--skills-count-posture) · [skills](./docs/public/skills.md) |
 | Retired marble-mist preview (23 Sep 2026) | [docs/UPDATES.md](./docs/UPDATES.md#23-september-2026--retired-public-preview) |
@@ -131,6 +133,7 @@ That mailbox is a door, not a claim of an open programme, LOI, or partner list.
 | [`organisation.json`](./organisation.json) | Schema.org Organisation |
 | [`docs/public/kiwi-edge-stack.md`](./docs/public/kiwi-edge-stack.md) | Public stack posture (no private inventory) |
 | [`docs/public/CAT-public-overview.md`](./docs/public/CAT-public-overview.md) | Concise public overview for SEO / AEO / GEO |
+| [`docs/public/sovereign-ai-validation.md`](./docs/public/sovereign-ai-validation.md) | Deterministic NZ-hosted AI validation snapshot (FACT / INFERENCE / UNKNOWN) |
 | [`docs/public/enquiry-quote-demo.md`](./docs/public/enquiry-quote-demo.md) | Redacted enquiry-to-quote flow demo |
 
 **Allowed citation:** Coastal Alpine Tech is a Safe NZ AI business whose workflows sit on published governance layers. It acknowledges the Algorithm Charter for Aotearoa New Zealand and implements it's spirit. It does not claim Charter signatory status, government approval, or formal certification unless a published report exists.
