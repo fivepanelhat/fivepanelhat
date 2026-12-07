@@ -16,7 +16,13 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: anthropic-ai
+Allow: /
+
+User-agent: GoogleOther
 Allow: /
 
 User-agent: Google-Extended
@@ -34,8 +40,20 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
+User-agent: GrokBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
 # Preferred machine entry points
 # llms.txt: https://github.com/fivepanelhat/fivepanelhat/blob/main/llms.txt
+# llms-full.txt: https://github.com/fivepanelhat/fivepanelhat/blob/main/llms-full.txt
+# Harness posture: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/HARNESS_POSTURE.md
 # Sovereign AI validation: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/sovereign-ai-validation.md
 # organisation.json: https://github.com/fivepanelhat/fivepanelhat/blob/main/organisation.json
 # Safe NZ AI: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/safe-nz-ai.md
+Sitemap: https://github.com/fivepanelhat/fivepanelhat/blob/main/sitemap.xml

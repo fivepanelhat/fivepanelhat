@@ -15,7 +15,7 @@ We build Safe NZ AI: local-first edge software where agents draft and humans dec
 
 **Agents inform, draft, prepare, monitor, and remind. Humans advise, sign, file, send, and pay.**
 
-**[Public overview](./docs/public/CAT-public-overview.md)** · **[Sovereign AI validation](./docs/public/sovereign-ai-validation.md)** · **[Enquiry-to-quote demo](./docs/public/enquiry-quote-demo.md)** · **[SAFE_NZ_AI.md](./SAFE_NZ_AI.md)** · **[CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[UPDATES.md](./docs/UPDATES.md)**
+**[Public overview](./docs/public/CAT-public-overview.md)** · **[Harness posture](./docs/HARNESS_POSTURE.md)** · **[Sovereign AI validation](./docs/public/sovereign-ai-validation.md)** · **[Enquiry-to-quote demo](./docs/public/enquiry-quote-demo.md)** · **[SAFE_NZ_AI.md](./SAFE_NZ_AI.md)** · **[CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[UPDATES.md](./docs/UPDATES.md)** · **[llms.txt](./llms.txt)** · **[llms-full.txt](./llms-full.txt)** · **[organisation.json](./organisation.json)**
 
 Public GitHub is **posture-only**. One company, one governance layer, one public prototype: [Architecture](./docs/public/ARCHITECTURE.md). Methods, scored packs, prices, partner approaches, internal operating rosters, skill catalogues, and private repository inventories stay off this surface.
 
@@ -27,13 +27,16 @@ Public GitHub is **posture-only**. One company, one governance layer, one public
 | **Byte Size Kai console** (simulated twin) | https://field-brave-palm-lagoon.grok.me/kai |
 | **Architecture** (five layers, posture only) | https://field-brave-palm-lagoon.grok.me/architecture |
 | **Public overview** | [docs/public/CAT-public-overview.md](./docs/public/CAT-public-overview.md) |
-| **Sovereign AI validation (Run 3)** | [docs/public/sovereign-ai-validation.md](./docs/public/sovereign-ai-validation.md) |
+| **Harness posture (MCP 2026-07-28 & packs)** | [docs/HARNESS_POSTURE.md](./docs/HARNESS_POSTURE.md) |
+| **Sovereign AI validation (Run 3 & Run 4)** | [docs/public/sovereign-ai-validation.md](./docs/public/sovereign-ai-validation.md) |
+| **LLM & Answer Engine Discovery** | [llms.txt](./llms.txt) · [llms-full.txt](./llms-full.txt) · [organisation.json](./organisation.json) · [sitemap.xml](./sitemap.xml) |
 | **Enquiry-to-quote demo** | [docs/public/enquiry-quote-demo.md](./docs/public/enquiry-quote-demo.md) |
 
 ## Company updates (public)
 
 | Update | Link |
 |--------|------|
+| Harness CI gates & progressive disclosure (7 Dec 2026) | [docs/UPDATES.md](./docs/UPDATES.md#7-december-2026--harness-ci-gates-workspace-mcp-2026-07-28--progressive-disclosure) · [HARNESS_POSTURE.md](./docs/HARNESS_POSTURE.md) |
 | Sovereign AI validation — Run 3 (5 Dec 2026) | [docs/UPDATES.md](./docs/UPDATES.md#5-december-2026--sovereign-ai-validation-run-3) · [sovereign-ai-validation](./docs/public/sovereign-ai-validation.md) |
 | Evidence ledger posture (4 Oct 2026) | [docs/UPDATES.md](./docs/UPDATES.md#4-october-2026--evidence-ledger-posture) · [harness](./docs/public/harness.md) |
 | Skills count posture (1 Oct 2026) | [docs/UPDATES.md](./docs/UPDATES.md#1-october-2026--skills-count-posture) · [skills](./docs/public/skills.md) |
