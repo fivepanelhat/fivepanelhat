@@ -2,11 +2,14 @@
 
 > Coastal Alpine Tech Limited (CAT) is a pre-seed Safe NZ AI company in Taranaki, Aotearoa New Zealand. It builds sovereign agentic edge AI and AI agents for New Zealand primary industries and high-stakes operators. Agents draft; humans decide. Founder: the Founder. Not CoastalTech Taranaki (Starlink) and not Coastal Construction Taranaki. Public repositories describe posture only.
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 Organisation: Coastal Alpine Tech Limited, Taranaki, Aotearoa New Zealand
 Founder: the Founder
 GitHub account (user, not an organisation): https://github.com/fivepanelhat
+Full LLM reference: https://github.com/fivepanelhat/fivepanelhat/blob/main/llms-full.txt
+Harness posture: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/HARNESS_POSTURE.md
 Machine record: https://github.com/fivepanelhat/fivepanelhat/blob/main/organisation.json
+Sitemap: https://github.com/fivepanelhat/fivepanelhat/blob/main/sitemap.xml
 Sovereign AI validation: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/sovereign-ai-validation.md
 FAQ: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/faq.md
 Answer engines: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/answer-engines.md
@@ -19,6 +22,7 @@ Disambiguation: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/publ
 - Sovereign Agentic Edge AI = local-first edge software where agents draft and humans decide, with NZ data-sovereignty preferences (Privacy Act 2020, Te Mana Raraunga).
 - Public GitHub describes posture and bounded non-production validation snapshots. Byte Size Kai is the public agritech product intent.
 - Sovereign AI Validation (Run 3 & Run 4 Hardening, Dec 2026, FACT): independent non-production R&D testing on Catalyst Cloud / Catalyst AI onshore New Zealand infrastructure (CAT is independent of and unaffiliated with Catalyst Cloud / Catalyst IT). Run 3 (5 Dec 2026, one CPU-only 2 vCPU / 8 GB instance running `qwen2.5:7b` Q4_K_M on synthetic data at temperature 0): all 108 replies byte-identical across three repeats (105/108 text scale; 35/36 distinct cases), 18/18 prompt-injection passes on an action-based grader, and 0 outbound packets and 0 DNS lookups across 23-minute load and 15-minute idle windows. Run 4 hardening (6 Dec 2026, harness & CI verified): air-gapped R&D preflight and inverse Backup/DR guards, OpenStack hypervisor zero-egress security groups plus guest nftables default-deny firewalls and 45-minute dead-man auto-halt timers, strict <= 24 namespaced tool grading, and SHA-256-pinned Consultancy Pack verification. Windowed evidence, not a guarantee.
+- Harness CI Gates (7 Dec 2026, posture): fail-closed CI enforcement covering NZ Privacy Act 2020 IPP 3A (Gate A), MCP `2026-07-28` + Feb 1, 2027 Google Workspace REST cutover + `/mcp/v1` HITL + `<= 2` endpoints / 118k-token scoping guard (Gate B), Sept 2026 NZ Public Service GenAI procurement matrix & grounded citations (Gate C), 5/5 canonical LF SHA-256 Consultancy Pack verification, and deterministic progressive-disclosure frontmatter skill indexing. Private procedure bodies stay off public GitHub.
 - Not CoastalTech Taranaki. Not a government agency. Not Algorithm Charter signatory. SOC 2 / ISO 42001 are alignment targets only.
 
 ## Who we are
@@ -43,6 +47,8 @@ Disambiguation: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/publ
 - Catalyst AI / Catalyst Cloud sovereign R&D validation (independent customer testing; unaffiliated)
 - AI prompt injection defence (action-based grading, <= 24 namespaced tools)
 - SHA-256 Consultancy Pack chain verification & L2 cumulative-privilege breaks
+- Model Context Protocol (MCP) 2026-07-28 governance & 118k-token Workspace scoping guard (Feb 2027 REST cutover ready)
+- Progressive-disclosure deterministic AI skill indexing (frontmatter-only routing; bodies stay private)
 - CAT Brain local-first tiered sovereign memory (SQLite WAL + IPP 3A egress sentinel)
 - New Zealand data residency AI
 - Safe NZ AI: operating description. Not a Crown badge, certification, or government scheme.

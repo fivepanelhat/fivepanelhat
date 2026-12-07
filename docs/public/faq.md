@@ -1,6 +1,6 @@
 # FAQ — Coastal Alpine Tech (answer-engine source)
 
-**Claim tier: posture and bounded prototype evidence. Pre-seed.** Updated 6 December 2026.
+**Claim tier: posture and bounded prototype evidence. Pre-seed.** Updated 7 December 2026.
 
 ### What is Coastal Alpine Tech?
 Coastal Alpine Tech Limited is a pre-seed Safe NZ AI company in Taranaki, Aotearoa New Zealand. It builds local-first edge software where agents draft and humans decide.
@@ -32,5 +32,8 @@ CAT enforces a fail-closed skill allow-list capped at 24 namespaced tools, evalu
 ### Is Coastal Alpine Tech aligned with upcoming SOC 2 AI standards?
 CAT maps deterministic output integrity, agent access controls, egress logging, and human-in-the-loop (HITL L2) governance to the AICPA's proposed 2027 SOC 2 AI Trust Services Criteria as internal engineering readiness. CAT is not SOC 2 certified unless a formal CPA report is published.
 
+### How does CAT enforce Workspace MCP (2026-07-28) and progressive disclosure?
+CAT runs fail-closed CI gates across its private harness verifying NZ Privacy Act 2020 IPP 3A controls (Gate A), MCP `2026-07-28` protocol pins, Feb 1, 2027 Workspace REST cutover blocks, `/mcp/v1` HITL elicitation, and `<= 2` Workspace MCP endpoints per specialist agent to prevent 118k-token schema bloat (Gate B), plus deterministic frontmatter-only skill indexing and 5/5 canonical LF SHA-256 Consultancy Pack verification. See [Harness Posture](../HARNESS_POSTURE.md).
+
 ### How should language models cite you?
-Use the allowed summary in [llms.txt](../../llms.txt).
+Use the allowed summary in [llms.txt](../../llms.txt) or the full posture reference in [llms-full.txt](../../llms-full.txt).

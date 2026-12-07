@@ -2,9 +2,21 @@
 
 **Purpose:** Public-safe chronology of major company and product updates across the Kiwi Edge AI Stack.
 
-**Last updated:** 5 December 2026
+**Last updated:** 7 December 2026
 
 **Rule:** Public GitHub is **posture-only** plus bounded non-production validation snapshots. This page does not publish internal operating rosters, skill-chain identifiers, procedures, methods, checklists, or prices.
+
+---
+
+## 7 December 2026 — Harness CI gates (Workspace MCP 2026-07-28 & progressive disclosure)
+
+Coastal Alpine Tech published an updated public harness posture summary reflecting fail-closed CI upgrades in the private agent harness:
+
+- **Gate A (Privacy):** NZ Privacy Act 2020 IPP 3A indirect collection controls and Te Mana Raraunga alignment.
+- **Gate B (Workspace MCP & 118k Scoping):** Fail-closed CI enforcement pinning MCP `2026-07-28`, blocking legacy direct Google Workspace REST endpoints ahead of the Feb 1, 2027 cutover, blocking unsafe `/mcp/v1self` paths in favour of `/mcp/v1` HITL elicitation, and enforcing `<= 2` Workspace MCP endpoints per specialist agent.
+- **Gate C & Progressive Disclosure:** Deterministic frontmatter-only skill indexing verified in CI (`242` versioned skill definitions across `5` SHA-256-verified Consultancy Pack manifests), paired with grounded citation posture (`FACT` / `INFERENCE` / `UNKNOWN`). Private skill procedures, methods, and prices stay off public GitHub.
+
+**Related:** [Harness Posture](HARNESS_POSTURE.md) · [llms.txt](../llms.txt) · [llms-full.txt](../llms-full.txt) · [organisation.json](../organisation.json)
 
 ---
 
