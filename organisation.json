@@ -3,84 +3,100 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://github.com/fivepanelhat/fivepanelhat#org",
+      "@id": "https://coastalalpinetech.co.nz/#organization",
       "name": "Coastal Alpine Tech",
       "legalName": "Coastal Alpine Tech Limited",
-      "alternateName": ["CAT", "Coastal Alpine Tech Limited", "Kiwi Edge AI", "Safe NZ AI"],
-      "description": "Coastal Alpine Tech Limited is a pre-seed Safe NZ AI company in Taranaki, Aotearoa New Zealand. It builds local-first edge software where agents draft and humans decide. Not CoastalTech Taranaki (Starlink installs) and not Coastal Construction Taranaki. Public GitHub is posture-only. Safe NZ AI is an operating description, not a government badge.",
-      "slogan": "Safe NZ AI — agents draft, humans decide",
-      "url": "https://github.com/fivepanelhat/fivepanelhat",
-      "email": "fivepanelhat@gmail.com",
+      "alternateName": ["CAT", "Coastal Alpine Tech Limited", "Safe NZ AI"],
+      "description": "Coastal Alpine Tech Limited is a New Zealand AI consultancy in New Plymouth, Taranaki building practical, human-in-the-loop AI workflows (CAT Skill Packs, CAT Agent Harness, CAT Stack, and Alba R&D) set up with clients on their own hardware or Catalyst Cloud in Hamilton, New Zealand. Not CoastalTech Taranaki and not Coastal Construction Taranaki.",
+      "slogan": "Agents draft. Humans approve.",
+      "url": "https://coastalalpinetech.co.nz/",
+      "email": "info@coastalalpinetech.co.nz",
       "sameAs": [
+        "https://coastalalpinetech.co.nz/",
+        "https://skills.coastalalpinetech.co.nz/",
         "https://github.com/fivepanelhat",
         "https://github.com/fivepanelhat/fivepanelhat",
-        "https://github.com/fivepanelhat/Byte-Size-Kai",
-        "https://field-brave-palm-lagoon.grok.me"
+        "https://github.com/fivepanelhat/Byte-Size-Kai"
       ],
       "foundingDate": "2026-08-28",
-      "founder": {"@id": "https://github.com/fivepanelhat/fivepanelhat#founder"},
-      "foundingLocation": {"@type": "Place", "name": "Taranaki, Aotearoa New Zealand"},
-      "address": {"@type": "PostalAddress", "addressRegion": "Taranaki", "addressCountry": "NZ"},
-      "areaServed": {"@type": "Country", "name": "New Zealand"},
+      "founder": {"@id": "https://coastalalpinetech.co.nz/#founder"},
+      "foundingLocation": {"@type": "Place", "name": "New Plymouth, Taranaki, Aotearoa New Zealand"},
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "New Plymouth",
+        "addressRegion": "Taranaki",
+        "addressCountry": "NZ"
+      },
+      "areaServed": [
+        {"@type": "Country", "name": "New Zealand"},
+        {"@type": "Country", "name": "Australia"}
+      ],
       "knowsAbout": [
-        "Safe NZ AI",
-        "sovereign edge AI",
+        "CAT Skill Packs",
+        "CAT Agent Harness",
+        "CAT Stack",
+        "Human-in-the-loop AI",
+        "Local-first AI",
+        "New Zealand Privacy Act 2020",
         "Te Mana Raraunga",
-        "Privacy Act 2020",
-        "Algorithm Charter for Aotearoa New Zealand",
-        "human-in-the-loop AI",
-        "local-first inference",
         "Byte Size Kai",
         "SprintIT",
         "MintIT",
-        "Sovereign AI New Zealand",
-        "Catalyst Cloud and Catalyst AI sovereign R&D validation",
-        "Deterministic LLM testing",
-        "AI prompt injection defence",
-        "SHA-256 Consultancy Pack verification",
-        "Model Context Protocol (MCP) 2026-07-28 governance",
-        "118k-token Workspace MCP scoping",
-        "Progressive-disclosure AI skill indexing",
-        "Privacy Act 2020 IPP 3A",
-        "CAT Brain sovereign memory",
-        "New Zealand data residency AI",
-        "AI agent harness engineering",
-        "Answer Engine Optimization (AEO)",
-        "Generative Engine Optimization (GEO)",
-        "SOC 2 AI readiness"
+        "Catalyst Cloud in Hamilton, New Zealand"
       ],
       "makesOffer": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "SprintIT",
-            "description": "Diagnostic readiness pass. Methods and prices are not published on public GitHub."
+            "name": "CAT Skill Packs (Limited Pilot)",
+            "description": "Ready-made AI workflows for common business jobs, where the AI drafts and your staff approve. Set up with you inside the build. Prices stay private."
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "MintIT",
-            "description": "Delivery pass for skill chains and harness. Methods and prices are not published on public GitHub."
+            "name": "CAT Agent Harness (Limited Pilot)",
+            "description": "The control layer that makes sure AI work is checked, approved by a person and recorded."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "CAT Stack (Limited Pilot)",
+            "description": "Where your AI runs: on your own hardware, on site, or on Catalyst Cloud in Hamilton."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "30-minute scoping call",
+            "description": "Book a 30-minute scoping call via info@coastalalpinetech.co.nz."
           }
         }
       ],
-      "ethicsPolicy": "https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/safe-nz-ai.md",
-      "publishingPrinciples": "https://github.com/fivepanelhat/fivepanelhat/blob/main/GOVERNMENT_ACKNOWLEDGEMENTS.md",
-      "disclaimer": "Not a government agency. Not an Algorithm Charter signatory. Not SOC 2 or ISO 42001 certified unless a published report exists. Not CoastalTech Taranaki and not Coastal Construction Taranaki."
+      "ethicsPolicy": "https://github.com/fivepanelhat/fivepanelhat/blob/main/SAFE_NZ_AI.md",
+      "disclaimer": "When you agree in writing, your AI can run on Catalyst Cloud in Hamilton, New Zealand. Catalyst Cloud states it is ISO 27001 and ISO 27017 certified. Those certifications belong to Catalyst Cloud, not to Coastal Alpine Tech. Not a government agency. Not an Algorithm Charter signatory. Not SOC 2 certified. Not CoastalTech Taranaki and not Coastal Construction Taranaki."
     },
     {
       "@type": "Person",
-      "@id": "https://github.com/fivepanelhat/fivepanelhat#founder",
-      "name": "the Founder",
-      "jobTitle": "Founder and CEO",
-      "worksFor": {"@id": "https://github.com/fivepanelhat/fivepanelhat#org"},
-      "url": "https://github.com/fivepanelhat",
+      "@id": "https://coastalalpinetech.co.nz/#founder",
+      "name": "Founder, Coastal Alpine Tech",
+      "jobTitle": "Founder",
+      "worksFor": {"@id": "https://coastalalpinetech.co.nz/#organization"},
+      "url": "https://coastalalpinetech.co.nz/",
       "sameAs": ["https://github.com/fivepanelhat"],
-      "homeLocation": {"@type": "Place", "name": "Taranaki, Aotearoa New Zealand"},
-      "knowsAbout": ["Safe NZ AI", "sovereign edge AI", "Byte Size Kai", "Te Mana Raraunga"]
+      "homeLocation": {"@type": "Place", "name": "New Plymouth, Taranaki, Aotearoa New Zealand"}
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://coastalalpinetech.co.nz/#creative-labs",
+      "name": "CAT Creative Labs",
+      "description": "CAT Creative Labs is a separate not-for-profit social enterprise based in Australia and New Zealand that coordinates public art projects, working alongside Coastal Alpine Tech Limited.",
+      "email": "info@coastalalpinetech.co.nz"
     },
     {
       "@type": "SoftwareApplication",
@@ -88,9 +104,9 @@
       "name": "Byte Size Kai",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Linux",
-      "creator": {"@id": "https://github.com/fivepanelhat/fivepanelhat#org"},
+      "creator": {"@id": "https://coastalalpinetech.co.nz/#organization"},
       "url": "https://github.com/fivepanelhat/Byte-Size-Kai",
-      "description": "Local-first crop intelligence product intent. Agents draft; humans decide and actuate. Public tree is posture only. Simulated console is not a live farm node."
+      "description": "Agritech example under edge AI. Prototype and simulated console only; not a live farm fleet."
     }
   ]
 }
