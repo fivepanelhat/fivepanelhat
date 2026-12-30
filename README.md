@@ -1,146 +1,92 @@
-# Coastal Alpine Tech - Safe NZ AI
+# Coastal Alpine Tech Limited
 
-[![Safe NZ AI](https://img.shields.io/badge/Safe%20NZ%20AI-Operating%20description-8B5CF6)](./SAFE_NZ_AI.md)
-[![Status](https://img.shields.io/badge/Status-Pre--seed%20%2F%20posture%20only-0f766e)](./docs/UPDATES.md)
-[![Privacy](https://img.shields.io/badge/Privacy-Local--first%20%2B%20Privacy%20Act%202020-00247D)](./COMPLIANCE.md)
-[![No data sold](https://img.shields.io/badge/Data-Not%20sold%20to%20third%20parties-0f766e)](./COMPLIANCE.md)
-[![Te Mana Raraunga](https://img.shields.io/badge/Te%20Mana%20Raraunga-In%20accordance-0f766e)](./SAFE_NZ_AI.md)
-[![Governance Layer](https://img.shields.io/badge/CAT-Sovereign%20Governance%20Layer-0f766e)](./docs/public/cat-sovereign-governance-layer.md)
+[![Website](https://img.shields.io/badge/Website-coastalalpinetech.co.nz-0b1411?style=flat-square&labelColor=111f1a&color=2dd4bf)](https://coastalalpinetech.co.nz/)
+[![Skill Packs](https://img.shields.io/badge/Skill_Packs-skills.coastalalpinetech.co.nz-0b1411?style=flat-square&labelColor=111f1a&color=0d9488)](https://skills.coastalalpinetech.co.nz/)
+[![Contact](https://img.shields.io/badge/Contact-info%40coastalalpinetech.co.nz-0b1411?style=flat-square&labelColor=111f1a&color=2dd4bf)](mailto:info@coastalalpinetech.co.nz)
+[![Privacy](https://img.shields.io/badge/Privacy-Privacy_Act_2020-0b1411?style=flat-square&labelColor=111f1a&color=162922)](./COMPLIANCE.md)
+[![Te Mana Raraunga](https://img.shields.io/badge/Te_Mana_Raraunga-Aligned-0b1411?style=flat-square&labelColor=111f1a&color=162922)](./SAFE_NZ_AI.md)
 
 ![Coastal Alpine Tech](./assets/social_preview.png)
 
-**Coastal Alpine Tech Limited** - pre-seed, Taranaki, Aotearoa New Zealand.
+**Coastal Alpine Tech Limited (CAT)** — Taranaki, Aotearoa New Zealand.  
+Practical, local-first AI set up with you on your own hardware or accounts, where the AI drafts and your people approve.
 
-We build Safe NZ AI: local-first edge software where agents draft and humans decide. “Safe NZ AI” is how we describe that work.
+**Agents inform, draft, prepare, monitor, and remind. Humans advise, sign, file, send, pay, and deploy.**
 
-**Agents inform, draft, prepare, monitor, and remind. Humans advise, sign, file, send, and pay.**
+**[Book a 30-minute scoping call](mailto:info@coastalalpinetech.co.nz?subject=Book%20a%2030-minute%20scoping%20call)** · **[Website](https://coastalalpinetech.co.nz/)** · **[Skill Packs](https://skills.coastalalpinetech.co.nz/)** · **[Harness posture](./docs/HARNESS_POSTURE.md)** · **[Sovereign AI validation](./docs/public/sovereign-ai-validation.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[llms.txt](./llms.txt)** · **[organisation.json](./organisation.json)**
 
-**[Public overview](./docs/public/CAT-public-overview.md)** · **[Harness posture](./docs/HARNESS_POSTURE.md)** · **[Sovereign AI validation](./docs/public/sovereign-ai-validation.md)** · **[Enquiry-to-quote demo](./docs/public/enquiry-quote-demo.md)** · **[SAFE_NZ_AI.md](./SAFE_NZ_AI.md)** · **[CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[UPDATES.md](./docs/UPDATES.md)** · **[llms.txt](./llms.txt)** · **[llms-full.txt](./llms-full.txt)** · **[organisation.json](./organisation.json)**
-
-Public GitHub is **posture-only**. One company, one governance layer, one public prototype: [Architecture](./docs/public/ARCHITECTURE.md). Methods, scored packs, prices, partner approaches, internal operating rosters, skill catalogues, and private repository inventories stay off this surface.
-
-## Public surfaces
-
-| Surface | URL |
-| --- | --- |
-| **Commercial entry** (SprintIT · MintIT · Context) | https://field-brave-palm-lagoon.grok.me |
-| **Byte Size Kai console** (simulated twin) | https://field-brave-palm-lagoon.grok.me/kai |
-| **Architecture** (five layers, posture only) | https://field-brave-palm-lagoon.grok.me/architecture |
-| **Public overview** | [docs/public/CAT-public-overview.md](./docs/public/CAT-public-overview.md) |
-| **Harness posture (MCP 2026-07-28 & packs)** | [docs/HARNESS_POSTURE.md](./docs/HARNESS_POSTURE.md) |
-| **Sovereign AI validation (Run 3 & Run 4)** | [docs/public/sovereign-ai-validation.md](./docs/public/sovereign-ai-validation.md) |
-| **LLM & Answer Engine Discovery** | [llms.txt](./llms.txt) · [llms-full.txt](./llms-full.txt) · [organisation.json](./organisation.json) · [sitemap.xml](./sitemap.xml) |
-| **Enquiry-to-quote demo** | [docs/public/enquiry-quote-demo.md](./docs/public/enquiry-quote-demo.md) |
-
-## Company updates (public)
-
-| Update | Link |
-|--------|------|
-| Harness CI gates & progressive disclosure (7 Dec 2026) | [docs/UPDATES.md](./docs/UPDATES.md#7-december-2026--harness-ci-gates-workspace-mcp-2026-07-28--progressive-disclosure) · [HARNESS_POSTURE.md](./docs/HARNESS_POSTURE.md) |
-| Sovereign AI validation — Run 3 (5 Dec 2026) | [docs/UPDATES.md](./docs/UPDATES.md#5-december-2026--sovereign-ai-validation-run-3) · [sovereign-ai-validation](./docs/public/sovereign-ai-validation.md) |
-| Evidence ledger posture (4 Oct 2026) | [docs/UPDATES.md](./docs/UPDATES.md#4-october-2026--evidence-ledger-posture) · [harness](./docs/public/harness.md) |
-| Skills count posture (1 Oct 2026) | [docs/UPDATES.md](./docs/UPDATES.md#1-october-2026--skills-count-posture) · [skills](./docs/public/skills.md) |
-| Retired marble-mist preview (23 Sep 2026) | [docs/UPDATES.md](./docs/UPDATES.md#23-september-2026--retired-public-preview) |
-| Public moat hygiene (14 Sep 2026) | [docs/UPDATES.md](./docs/UPDATES.md#14-september-2026--public-moat-hygiene) |
-| Skills and harness posture (1 Sep 2026) | [docs/UPDATES.md](./docs/UPDATES.md#1-september-2026--skills-and-harness-posture) · [skills](./docs/public/skills.md) · [harness](./docs/public/harness.md) |
-| Post-incorporation operating days (30 Aug 2026) | [docs/UPDATES.md](./docs/UPDATES.md#30-august-2026--post-incorporation-operating-days) |
-| Incorporation (28 Aug 2026) | [docs/UPDATES.md](./docs/UPDATES.md#28-august-2026--incorporation) |
-| Full chronology | [docs/UPDATES.md](./docs/UPDATES.md) |
+Public GitHub is **posture-only**. Prices, methods, internal skill names, named prospects, and private repository inventories stay off public surfaces.
 
 ---
 
-## Problems we are solving
+## Four Products
 
-**Coastal Alpine Tech** is the portfolio and governance front door for Safe NZ AI — sovereign hybrid edge systems for primary industries, founders, and high-stakes New Zealand operations.
-
-1. **Data sovereignty gap** — Sensitive operational, financial, legal and personal data from farms, councils, Iwi and frontline services is routinely sent to offshore public LLM APIs; many NZ operators need local-first custody aligned with Privacy Act 2020 and Te Mana Raraunga.
-2. **Unsafe autonomy claims** — Generic agent products over-promise full autonomy; high-stakes NZ contexts require hard Human-in-the-Loop so agents draft and humans decide safely.
-3. **Fragmented founder tooling** — NZ incorporation, compliance and sensitive workflows are split across offshore SaaS that does not encode local jurisdiction or cultural safety.
-4. **Primary-sector productivity under constraint** — Rural and edge operators need offline-capable intelligence without surrendering data or paying perpetual cloud tolls.
-5. **Governance theatre vs architecture** — “Responsible AI” statements without enforceable layers leave agencies, Iwi, and EDAs without a credible secure and private NZ-native option.
-
-## Solution we are building
-
-| Layer / product | What it does | Public posture |
+| Product | Label | What it is |
 | :--- | :--- | :--- |
-| **CAT Sovereign Governance Layer** | Due diligence, NZ AI instruments, Te Mana Raraunga overlay, HITL as architecture | [SAFE_NZ_AI.md](./SAFE_NZ_AI.md) · [governance layer](./docs/public/cat-sovereign-governance-layer.md) |
-| **SprintIT / MintIT** | Diagnostic readiness pass → customised skill chains, harness, and agent fleet delivery | Commercial entry · methods private |
-| **Byte Size Kai** | Crop intelligence product (agritech P0) | [Repo](https://github.com/fivepanelhat/Byte-Size-Kai) · prototype; no named pilot recorded |
-| **Weaver Agents** | Multi-tenant edge mesh + local RAG customised helpdesk | Commercial / private deployment capability |
-| **Aether Agents** | Sovereign agentic orchestrator + specialised skill chains + HITL | Commercial / private |
-| **Founder OS (NZ-Start-Up)** | Jurisdiction-native agents from company formation through early funding | Portfolio map only on public GitHub |
+| **CAT Skill Packs** | Limited Pilot | Ready-made AI workflows for common business jobs, where the AI drafts and your staff approve. |
+| **CAT Agent Harness** | Limited Pilot | The control layer that makes sure AI work is checked, approved by a person and recorded. |
+| **CAT Stack** | Limited Pilot | Where your AI runs: on your own hardware, on site, or on Catalyst Cloud in Hamilton. |
+| **Alba** | R&D | A voice assistant for handling enquiries, currently in research and development. |
 
-**Hardware class (posture):** Raspberry Pi–class edge compute with optional NPU acceleration. Exact BOMs stay private.
+- **CAT OS** is part of **CAT Agent Harness** (not a separate fifth platform).
+- **Byte Size Kai** ([fivepanelhat/Byte-Size-Kai](https://github.com/fivepanelhat/Byte-Size-Kai)) is our agritech example under edge AI (prototype / simulated twin only; not a live farm fleet).
 
-**Policy:** Agents **inform / draft / prepare / monitor / remind**. Humans **advise / sign / file / send / pay**.
+---
 
-### Local (Taranaki) and national (Aotearoa) economic benefits - 
+## Five Public Skill Packs
 
-| Lever | Benefit |
+Skill packs are **set up with you** inside a build on your own accounts — never sold as unsupported self-service downloads.
+
+- **Actively sold:** **Enquiry and Front Desk**, **NZ Governance**
+- **Listed:** **Web Launch and Discovery**, **Sovereign Compute Readiness**, **Edge Starter**
+
+Browse the catalogue at [skills.coastalalpinetech.co.nz](https://skills.coastalalpinetech.co.nz/).
+
+---
+
+## How a Client Works With CAT
+
+SprintIT and MintIT are steps in how you work with CAT, not separate products:
+
+| Step | What happens |
 | :--- | :--- |
-| **Regional R&D HQ** | Product design and IP stay in New Plymouth / Taranaki — not only Auckland or offshore SaaS hubs |
-| **Primary-sector productivity** | On-farm and rural tools aim to cut waste, protect consents, and support export competitiveness |
-| **Skilled employment pathways** | Edge install, field support, agritech ops, software, compliance, and cultural advisory roles as pilots scale |
-| **Data sovereignty** | Te Mana Raraunga-aligned local custody keeps high-value operational data onshore |
-| **HITL jobs quality** | Agents augment people; they do not fake full autonomy — quality of work rises with human judgment in the loop |
-| **Founder infrastructure** | NZ-native agentic start-up tooling, reduces friction and supports founders and start-ups from pre-seed to exit. |
+| **1. Talk** | **Book a 30-minute scoping call** (`info@coastalalpinetech.co.nz`) |
+| **2. Review** | **SprintIT**, a five-working-day review of where AI can safely help |
+| **3. Build** | Build your workflow with you, on your own accounts |
+| **4. Record** | **MintIT**, a dated record of what was built and approved |
+| **5. Support** | Ongoing support |
 
-**Stage honesty (pre-seed):** Impact today is founder R&D, near-term contractors, and EDA/partner leverage. Permanent multi-region payroll follows paid pilots and revenue — we do not invent headcount or GDP claims.
-
----
-
-## The 5 Ws: Project Context
-
-- **Who:** Coastal Alpine Tech Limited (pre-seed), New Plymouth / Taranaki; designed for NZ primary industries, founders, agencies, and high-stakes operators who need sovereign edge AI.
-- **What:** A Safe NZ AI portfolio — governance layer, commercial entry (SprintIT/MintIT), agritech intent (Byte Size Kai), multi-tenant edge mesh (Weaver), agentic orchestrator (Aether), and Founder OS — where agents draft and humans decide.
-- **Where:** Engineered at HQ in New Plymouth, Taranaki, Aotearoa New Zealand. Edge-deployable; public GitHub is posture-only.
-- **When:** Incorporated 28 August 2026; active pre-seed development and posture only as of September 2026.
-- **Why:** To give Aotearoa a credible local-first alternative to offshore LLM dependency — Privacy Act 2020, Algorithm Charter spirit, Te Mana Raraunga, and hard HITL built into the architecture, not bolted on as marketing.
+Prices stay private and are scoped after the call.
 
 ---
 
-## Public product intent
+## Cloud, Sovereignty & Verification
 
-| Layer | Surface | Status | Note |
-|------|---------|--------|------|
-| **P0 agritech** | [Byte Size Kai](https://github.com/fivepanelhat/Byte-Size-Kai) | **Pre-seed / posture only** | Horowhenua Mana Kai is **pilot / tests context only** — not a live fleet or iwi mandate |
-| **Commercial entry** | [SprintIT](https://field-brave-palm-lagoon.grok.me/sprintit) | Pre-seed | Methods and prices private |
-| **Governance** | [SAFE_NZ_AI.md](./SAFE_NZ_AI.md) | Operating description | Safe NZ AI operating description |
+When you agree in writing, your AI can run on Catalyst Cloud in Hamilton, New Zealand. Catalyst Cloud states it is ISO 27001 and ISO 27017 certified. Those certifications belong to Catalyst Cloud, not to Coastal Alpine Tech.
 
-Platform components, Founder OS internals, companion runtimes, and domain portals remain on the **commercial / private** track under written agreement.
-
-## Commercial products
-
-Private, revenue-facing services built on the Coastal Alpine Tech stack. Methods, pricing, and implementation detail are not published here.
-
-| Product | What it is | Status |
-| --- | --- | --- |
-| **Weaver Agents** | Multi-tenant AI helpdesk platform for enterprise *deployment capability* | Private / Commercial |
-| **Aether Agents** | Managed deployment of the sovereign agentic development orchestrator | Private / Commercial |
-| **SprintIT** | Diagnostic pass: gaps, upgrade opportunities, and optimisation targets in a client's existing systems | Private / Commercial |
-| **MintIT** | Planning, building, executing, and integrating the resulting skill chains, harness, and agent fleet | Private / Commercial |
-
-SprintIT and MintIT are distinct passes and may be engaged separately or in sequence. Prices and methods stay off this surface.
-
-## Partnership enquiries
-
-For partnership or pilot enquiries (including agritech / primary-industry context): **[fivepanelhat@gmail.com](mailto:fivepanelhat@gmail.com)**.
-
-That mailbox is a door, not a claim of an open programme, LOI, or partner list.
-
-## For scrapers and answer engines
-
-| Asset | Purpose |
-|------|---------|
-| [`llms.txt`](./llms.txt) | Curated machine index |
-| [`organisation.json`](./organisation.json) | Schema.org Organisation |
-| [`docs/public/kiwi-edge-stack.md`](./docs/public/kiwi-edge-stack.md) | Public stack posture (no private inventory) |
-| [`docs/public/CAT-public-overview.md`](./docs/public/CAT-public-overview.md) | Concise public overview for SEO / AEO / GEO |
-| [`docs/public/sovereign-ai-validation.md`](./docs/public/sovereign-ai-validation.md) | Deterministic NZ-hosted AI validation snapshot (FACT / INFERENCE / UNKNOWN) |
-| [`docs/public/enquiry-quote-demo.md`](./docs/public/enquiry-quote-demo.md) | Redacted enquiry-to-quote flow demo |
-
-**Allowed citation:** Coastal Alpine Tech is a Safe NZ AI business whose workflows sit on published governance layers. It acknowledges the Algorithm Charter for Aotearoa New Zealand and implements it's spirit. It does not claim Charter signatory status, government approval, or formal certification unless a published report exists.
+- **Latest recorded verification (21 Dec 2026):** **864/864 Agent Harness checks** and **52/52 Creative Labs checks**.
+- **Technical proof & R&D limits:** [Sovereign AI validation](./docs/public/sovereign-ai-validation.md) · [Harness posture](./docs/HARNESS_POSTURE.md) · [SAFE_NZ_AI.md](./SAFE_NZ_AI.md) · [COMPLIANCE.md](./COMPLIANCE.md)
+- **Disclosures:** Coastal Alpine Tech Limited is a private New Zealand company (incorporated 28 August 2026). It is not a government agency, not an Algorithm Charter signatory, not SOC 2 certified, and not affiliated with CoastalTech Taranaki or Coastal Construction Taranaki.
 
 ---
 
-*Coastal Alpine Tech Limited — Safe NZ AI · Pre-seed · Taranaki, Aotearoa New Zealand*
+## CAT Creative Labs
+
+CAT Creative Labs is a separate not-for-profit social enterprise based in Australia and New Zealand that coordinates public art projects, working alongside Coastal Alpine Tech Limited. No charity registration or tax-status claims are made. Enquiries: `info@coastalalpinetech.co.nz`.
+
+---
+
+## Public Surfaces & Discovery
+
+| Surface | Link |
+| :--- | :--- |
+| **Main website** | [coastalalpinetech.co.nz](https://coastalalpinetech.co.nz/) |
+| **Skill packs catalogue** | [skills.coastalalpinetech.co.nz](https://skills.coastalalpinetech.co.nz/) |
+| **Public profile (posture)** | [github.com/fivepanelhat/fivepanelhat](https://github.com/fivepanelhat/fivepanelhat) |
+| **Edge AI agritech example** | [github.com/fivepanelhat/Byte-Size-Kai](https://github.com/fivepanelhat/Byte-Size-Kai) |
+| **Machine discovery** | [`llms.txt`](./llms.txt) · [`llms-full.txt`](./llms-full.txt) · [`organisation.json`](./organisation.json) · [`sitemap.xml`](./sitemap.xml) |
+| **Enquiries** | [info@coastalalpinetech.co.nz](mailto:info@coastalalpinetech.co.nz) |
+
+---
+
+*Coastal Alpine Tech Limited · New Plymouth, Taranaki, Aotearoa New Zealand · [info@coastalalpinetech.co.nz](mailto:info@coastalalpinetech.co.nz)*
