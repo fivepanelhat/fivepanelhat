@@ -28,8 +28,7 @@ tags:
 Cross-cutting security skill for **all Coastal Alpine Tech** agentic workstreams
 (Kiwi Edge stack, founder OS, domain portals, whanau products).
 
-Canonical runtime enforcement: [NZ-Start-Up](https://github.com/fivepanelhat/NZ-Start-Up)
-(`nz_startup/hitl.py`, `agent_guardrails.py`, `untrusted.py`).
+Canonical runtime enforcement stays in the private stack.
 
 ## When to Use
 - Session start for any multi-step agent work

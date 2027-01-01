@@ -26,16 +26,16 @@ Notable changes to the Kiwi Edge AI Stack portfolio landing (`fivepanelhat/fivep
 ## [2026-07-27] — Alignment Week (landing hygiene)
 
 ### Added
-- **`docs/ALIGNMENT_EVIDENCE.md`** — pointer to Aether `docs/alignments/` (system of record); L1 claim rules; grant pack links
+- **`docs/ALIGNMENT_EVIDENCE.md`** — alignment evidence pointer; L1 claim rules; grant pack links
 - **`docs/README_CONGRUENCE_SNIPPET.md`** — drop-in L1-safe README congruence block
 
 ### Changed
-- **`COMPLIANCE.md`** — Alignment Evidence section → Aether library
+- **`COMPLIANCE.md`** — Alignment Evidence section
 - **`CAT_CONGRUENCE.md`** — investor one-liner uses **designed in accordance with Te Mana Raraunga**; claim tier note (L1 Designed)
 
 ### Notes
 - Full live `README.md` badge paste from congruence snippet remains optional follow-up (large file)
-- Scorecards and MVS plan stay on Aether — not duplicated here
+- Scorecards and MVS plan stay private — not duplicated here
 - PR #16
 
 ## Prior

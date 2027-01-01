@@ -45,7 +45,6 @@ This folder is the org-level home for grant discovery, tracking, and agent-assis
 
 - Org landing: [../../README.md](../../README.md)
 - Compliance framework: [../compliance/nz-ai-compliance-soc2/](../compliance/nz-ai-compliance-soc2/)
-- Aether skills source (local clone): `~/Aether/skills/`
 
 ---
 

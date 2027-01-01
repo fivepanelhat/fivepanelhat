@@ -1,8 +1,8 @@
 # Digest: CAT Architectural Standards
 
-**Source:** Aether `skills/cat-architectural-standards/SKILL.md` v1.0.0 (2026-07-11) 
+**Source:** CAT architectural standards digest v1.0.0 (2026-07-11) 
 **Extracted:** 2026-07-13 for funding knowledge base 
-**Full skill remains authoritative in Aether repo.**
+**This digest is the public summary.**
 
 ## Three standards
 
