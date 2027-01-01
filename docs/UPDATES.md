@@ -2,7 +2,7 @@
 
 **Purpose:** Public-safe chronology of major company and product updates across the Kiwi Edge AI Stack.
 
-**Last updated:** 7 December 2026
+**Last updated:** 2 January 2027
 
 **Rule:** Public GitHub is **posture-only** plus bounded non-production validation snapshots. This page does not publish internal operating rosters, skill-chain identifiers, procedures, methods, checklists, or prices.
 
@@ -14,7 +14,7 @@ Coastal Alpine Tech published an updated public harness posture summary reflecti
 
 - **Gate A (Privacy):** NZ Privacy Act 2020 IPP 3A indirect collection controls and Te Mana Raraunga alignment.
 - **Gate B (Workspace MCP & 118k Scoping):** Fail-closed CI enforcement pinning MCP `2026-07-28`, blocking legacy direct Google Workspace REST endpoints ahead of the Feb 1, 2027 cutover, blocking unsafe `/mcp/v1self` paths in favour of `/mcp/v1` HITL elicitation, and enforcing `<= 2` Workspace MCP endpoints per specialist agent.
-- **Gate C & Progressive Disclosure:** Deterministic frontmatter-only skill indexing verified in CI (`242` versioned skill definitions across `5` SHA-256-verified Consultancy Pack manifests), paired with grounded citation posture (`FACT` / `INFERENCE` / `UNKNOWN`). Private skill procedures, methods, and prices stay off public GitHub.
+- **Gate C & Progressive Disclosure:** Deterministic frontmatter-only skill indexing verified in CI (243 sovereign skills across `5` SHA-256-verified Consultancy Pack manifests), paired with grounded citation posture (`FACT` / `INFERENCE` / `UNKNOWN`). Private skill procedures, methods, and prices stay off public GitHub.
 
 **Related:** [Harness Posture](HARNESS_POSTURE.md) · [llms.txt](../llms.txt) · [llms-full.txt](../llms-full.txt) · [organisation.json](../organisation.json)
 
@@ -74,15 +74,14 @@ Public skills posture now states **116 named, versioned skills**. The figure rep
 
 ## 23 September 2026 — Retired public preview
 
-The Grok Build preview `kite-branch-marble-mist.grok.me` is **retired**. It is no longer a public door.
+Earlier preview hosts are retired. They are not public doors.
 
-Canonical public surfaces (simulated console, not a live fleet):
+Current public surfaces:
 
-- Commercial entry: https://field-brave-palm-lagoon.grok.me
-- Byte Size Kai console: https://field-brave-palm-lagoon.grok.me/kai
-- Architecture (posture): https://field-brave-palm-lagoon.grok.me/architecture
+- Main website: https://coastalalpinetech.co.nz/
+- Skill packs: https://skills.coastalalpinetech.co.nz/
 
-The old slug remains in git history only. Public trees must not relink it.
+Byte Size Kai is prototype only; no published demos.
 
 **Related:** [Byte Size Kai](https://github.com/fivepanelhat/Byte-Size-Kai)
 

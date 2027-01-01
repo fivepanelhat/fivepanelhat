@@ -50,7 +50,7 @@
           "itemOffered": {
             "@type": "Service",
             "name": "CAT Skill Packs (Limited Pilot)",
-            "description": "Ready-made AI workflows for common business jobs, where the AI drafts and your staff approve. Set up with you inside the build. Prices stay private."
+            "description": "Ready-made AI workflows for common business jobs, where the AI drafts and your staff approve. Limited Pilot. Available self-service or guided. Current NZD prices (excl. GST) are published at https://skills.coastalalpinetech.co.nz/licensing-and-delivery.html."
           }
         },
         {
@@ -74,7 +74,7 @@
           "itemOffered": {
             "@type": "Service",
             "name": "30-minute scoping call",
-            "description": "Book a 30-minute scoping call via info@coastalalpinetech.co.nz."
+            "description": "Book a 30-minute scoping call at https://coastalalpinetech.co.nz/enquire.html#book."
           }
         }
       ],
@@ -106,7 +106,7 @@
       "operatingSystem": "Linux",
       "creator": {"@id": "https://coastalalpinetech.co.nz/#organization"},
       "url": "https://github.com/fivepanelhat/Byte-Size-Kai",
-      "description": "Agritech example under edge AI. Prototype and simulated console only; not a live farm fleet."
+      "description": "Agritech example under edge AI. Prototype only; no published demos; not a live farm fleet."
     }
   ]
 }

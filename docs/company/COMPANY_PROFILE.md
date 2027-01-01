@@ -2,7 +2,7 @@
 
 **Document type:** Public-safe company profile (not a prospectus)  
 **Stage:** Pre-seed · **Region:** Taranaki, Aotearoa New Zealand  
-**Updated:** 2026-09-14 · **Version:** 0.3.0
+**Updated:** 2027-01-02 · **Version:** 0.3.0
 
 ---
 
@@ -15,7 +15,7 @@
 | **Incorporation** | 28 August 2026 (Taranaki) |
 | **Founder / CEO** | the Founder |
 | **Org home** | [github.com/fivepanelhat](https://github.com/fivepanelhat) |
-| **Contact** | fivepanelhat@gmail.com |
+| **Contact** | info@coastalalpinetech.co.nz |
 | **Focus** | Sovereign edge AI for New Zealand organisations under hard Human-in-the-Loop |
 
 Not a claim of raised Series capital, large commercial fleet deployment, or certified compliance products.
@@ -39,9 +39,18 @@ Coastal Alpine Tech is a **Safe NZ AI** business: sovereign, local-first edge AI
 
 ## What we build (summary)
 
-Public beachheads only — see **[CATALOGUE.md](./CATALOGUE.md)**.
+See **[CATALOGUE.md](./CATALOGUE.md)**.
 
-Named public surfaces: **Byte Size Kai**, **Sprintit AI**, and **Safe NZ AI / CAT Sovereign Governance Layer** posture pages.
+Coastal Alpine Tech Limited offers four products:
+
+| Product | Label |
+| --- | --- |
+| **CAT Skill Packs** | Limited Pilot |
+| **CAT Agent Harness** | Limited Pilot |
+| **CAT Stack** | Limited Pilot |
+| **Alba** | R&D |
+
+SprintIT and MintIT are steps in how you work with CAT, not extra products. **Byte Size Kai** is our agritech example under edge AI (prototype only; no published demos).
 
 Platform components, domain portals, Founder OS internals, and companion runtimes stay on the **commercial / private** track under written agreement.
 
@@ -70,7 +79,7 @@ Platform components, domain portals, Founder OS internals, and companion runtime
 
 ## Funding posture
 
-Non-dilutive preference. Agent drafts are never submissions. No public dollar figures on this surface.
+Non-dilutive preference. Agent drafts are never submissions. Current NZD prices (excl. GST) are published at [skills.coastalalpinetech.co.nz/licensing-and-delivery.html](https://skills.coastalalpinetech.co.nz/licensing-and-delivery.html).
 
 ---
 

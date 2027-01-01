@@ -6,7 +6,7 @@ description: Public role card only. Grant discovery support. Full fit scoring an
 metadata:
   status: public-stub
   owner: Coastal Alpine Tech
-  last_updated: "2026-08-24"
+  last_updated: "2027-01-02"
 ---
 
 # Grants Agent (public stub)

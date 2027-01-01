@@ -17,7 +17,7 @@ Extracted and curated knowledge for the **grants-agent** and human grant writers
 | :--- | :--- |
 | NZ AI Compliance + SOC 2 skill | `../../compliance/nz-ai-compliance-soc2/SKILL.md` |
 | Compliance references | `../../compliance/nz-ai-compliance-soc2/references/` |
-| CAT Architectural Standards | Aether `skills/cat-architectural-standards/SKILL.md` (digest local) |
+| CAT Architectural Standards | [digest](extracted-skills/cat-architectural-standards.md) |
 | Org product narrative | `../../../README.md` |
 | Funding guide / tracker | `../FUNDING_GUIDE.md`, `../FUNDING_TRACKER.md` |
 

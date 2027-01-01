@@ -30,5 +30,4 @@ Methods, prices, and scored worksheets stay off public GitHub.
 - [Sprintit AI](./sprintit-ai.md)
 - [Harness](./harness.md)
 - [CAT Sovereign Governance Layer](./cat-sovereign-governance-layer.md)
-- [Founder OS week note 7 Sep 2026](../FOUNDER_OS_WEEK_2026-09-07.md)
 - [Company updates](../UPDATES.md)

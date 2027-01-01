@@ -1,7 +1,7 @@
 # CAT Agent Harness — public posture
 
 **Organisation:** Coastal Alpine Tech  
-**Updated:** 1 October 2026
+**Updated:** 2 January 2027
 
 The private CAT Agent Harness is the runtime that enforces HITL and local-first defaults for CAT skills and tools.
 

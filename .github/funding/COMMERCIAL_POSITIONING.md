@@ -1,7 +1,7 @@
 # Commercial Positioning — Coastal Alpine Tech
 
 **Status:** Public stub · Pre-seed · Posture only  
-**Updated:** 14 September 2026
+**Updated:** 2 January 2027
 
 Public GitHub does **not** publish detailed GTM sequences, packaging worksheets, funnels, channel plans, or prices.
 

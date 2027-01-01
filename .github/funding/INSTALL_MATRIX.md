@@ -1,6 +1,6 @@
 # Install matrix — public notice
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only.
 
 Cross-repo install scripts, bootstrap pins, portal smoke checklists, and private-component install URLs are **commercial-track / private**.

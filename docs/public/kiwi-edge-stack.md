@@ -1,7 +1,7 @@
 # Kiwi Edge — public posture
 
 **Organisation:** Coastal Alpine Tech  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Rule:** Public repos are posture-only. Layer wiring diagrams, private repo inventories, methods, rubrics, and templates stay off this surface.
 
 Coastal Alpine Tech is a Safe NZ AI business: product work sits on the **CAT Sovereign Governance Layer** so agents draft and humans decide.

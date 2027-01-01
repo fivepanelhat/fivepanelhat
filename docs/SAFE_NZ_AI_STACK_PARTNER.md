@@ -1,6 +1,6 @@
 # Safe NZ AI Stack Partner
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only. Not a certification, partnership endorsement, or national mandate.
 
 ## Positioning

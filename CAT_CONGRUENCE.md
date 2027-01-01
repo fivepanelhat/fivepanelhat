@@ -2,7 +2,7 @@
 
 **Company:** Coastal Alpine Tech Limited  
 **Stage:** Pre-seed · **Region:** Taranaki, Aotearoa New Zealand  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only.
 
 Org home: [fivepanelhat/fivepanelhat](https://github.com/fivepanelhat/fivepanelhat)

@@ -21,16 +21,7 @@ All public `README.md` files in core fivepanelhat org repositories.
 | Repo | Notes |
 | :--- | :--- |
 | fivepanelhat | org profile: pre-seed + claim hygiene; WRITTEN |
-| Aether | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| coastal-alpine-stack | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| Coastal-Alpine-Core | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| Weaver | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| Front_Line_Whanau | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| Sovereign-Edge-Firmware | pre-seed line + overclaim soften + diagram note; WRITTEN |
 | Byte-Size-Kai | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| Sting-Operation-AI | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| SoilGuard-Portal | pre-seed line + overclaim soften + diagram note; WRITTEN |
-| AquaGuard-Portal | pre-seed line + overclaim soften + diagram note; WRITTEN |
 
 ## Mermaid <-> image alignment
 
@@ -41,7 +32,7 @@ Org and product READMEs use a consistent pattern:
 3. Mermaid system map for the **same conceptual layers**
 4. Optional layer summary table
 
-Layer naming may differ slightly by product (e.g. field sensors vs grow-room inputs) but maps to the same stack story: inputs -> edge runtime (RPi 5 16GB + Hailo-10H) -> actions/compliance -> optional Aether companion -> dual-platform hosts.
+Layer naming may differ slightly by product (e.g. field sensors vs grow-room inputs) but maps to the same stack story: inputs -> edge runtime (RPi 5 16GB + Hailo-10H) -> actions/compliance -> optional companion -> dual-platform hosts.
 
 ## Residual risks / follow-ups
 

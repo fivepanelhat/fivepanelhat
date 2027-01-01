@@ -49,7 +49,7 @@ A SprintIT readiness diagnostic to see what fits your workflow and what to leave
 
 ## Contact
 
-Book an introductory call when you are ready to look at your first workflow.  
+[Book a 30-minute scoping call](https://coastalalpinetech.co.nz/enquire.html#book) when you are ready to look at your first workflow.  
 
 Coastal Alpine Tech · Taranaki · New Zealand
 

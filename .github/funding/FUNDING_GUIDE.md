@@ -1,6 +1,6 @@
 # Funding Guide — public notice
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only.
 
 Non-dilutive funding playbooks, portfolio→fund maps, grant workflows, co-funding rules, and partner strategies are **commercial-track / private**.

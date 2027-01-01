@@ -2,7 +2,7 @@
 
 **Organisation:** Coastal Alpine Tech  
 **Location:** Taranaki, Aotearoa New Zealand  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only. Not a certificate, audit opinion, legal opinion, or formal quote.
 
 ## Direct answer
@@ -39,5 +39,5 @@ Nine support layers, shared control-plane detail, customer journey steps, matchi
 - [Kiwi Edge stack map](./kiwi-edge-stack.md)  
 - [Sprintit AI](./sprintit-ai.md)  
 - [Algorithm Charter for Aotearoa New Zealand](./algorithm-charter-for-aotearoa-new-zealand.md)  
-- [Government acknowledgements](../../GOVERNMENT_ACKNOWLEDGEMENTS.md)  
+- [Compliance](../../COMPLIANCE.md)  
 - [llms.txt](../../llms.txt)

@@ -1,23 +1,17 @@
 # Portfolio -> funding theme fit
 
+Public repositories only. Private repository inventories are not published here.
+
 | Repository | Role | Primary themes | Best funds (initial) | CAT tier lean |
 | :--- | :--- | :--- | :--- | :--- |
-| Coastal-Alpine-Core | Shared edge SDK | deeptech, sovereign-ai, edge | New to R&D, RDTI, NZIAT partner | Diamond |
-| Weaver | Multi-tenant RAG / orchestration | deeptech, ai, sovereign-ai | New to R&D, RDTI, NZIAT | Diamond / Platinum |
-| Aether | Agentic companion + computer use | ai, deeptech, capacity | New to R&D, Career Grant, NZIAT | Platinum |
-| coastal-alpine-stack | Deploy / remediate / compose | edge, primary systems | PSGF (systems), New to R&D | Diamond |
-| Byte-Size-Kai | Microgreens / cultivation | agritech, primary | PSGF, MABx partner | Gold -> Platinum |
-| Sting-Operation-AI | Hive biosecurity vision | agritech, biosecurity | PSGF, New to R&D | Gold -> Diamond |
-| AquaGuard-Portal | Water / runoff / turbidity | agritech, water, primary | PSGF, climate-adjacent | Gold -> Diamond |
-| SoilGuard-Portal | Soil N-P-K / moisture | agritech, soil, whenua | PSGF, MDF partner, MABx | Gold -> Diamond |
-| Sovereign-Edge-Firmware | ESP32 + mTLS MQTT | edge, primary, deeptech | PSGF, New to R&D | Diamond |
-| Front_Line_Whanau / hubs | Whanau digital support | maori, community | Careful - privacy first; MDF only with right kaitono | Gold + cultural |
+| fivepanelhat | Company profile and public posture | sovereign-ai, governance | New to R&D, RDTI | — |
+| Byte-Size-Kai | Agritech example under edge AI (prototype only; no published demos) | agritech, primary | PSGF, MABx partner | Gold -> Platinum |
 
 ## Canonical hardware (all edge claims)
 
-- **Raspberry Pi 5 - 16GB** 
-- **Hailo-10H** 40 TOPS (AI Accelerator / AI HAT+ 2) 
-- Local LLM: Ollama + `gemma4:e4b` (and Aether vision models as documented)
+- **Raspberry Pi 5 - 16GB**
+- **Hailo-10H** 40 TOPS (AI Accelerator / AI HAT+ 2)
+- Local LLM: Ollama + gemma4:e4b
 
 ## Hybrid hosts
 

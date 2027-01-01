@@ -2,7 +2,7 @@
 
 **Organisation:** Coastal Alpine Tech  
 **Tagline:** Don't audit. Sprintit.  
-**Updated:** 26 August 2026  
+**Updated:** 2 January 2027  
 **Status:** First commercial entry point. Method private.
 
 ## 1. One-line role
@@ -48,4 +48,4 @@ Coastal Alpine Tech is a Safe NZ AI business: Sprintit sits on the governance la
 ## 7. Canonical URL
 
 - This page: `docs/public/sprintit-ai.md`  
-- Company note: [docs/UPDATES.md — Sprintit AI](https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/UPDATES.md#25-august-2026--sprintit-ai-concise-report)
+- Company note: [docs/UPDATES.md — Sprintit AI](https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/sprintit-ai.md)

@@ -1,6 +1,6 @@
 # Security Policy
 
-**Coastal Alpine Tech Limited** · Last updated: 2026-07-21
+**Coastal Alpine Tech Limited** · Last updated: 2027-01-02
 
 ## Reporting a vulnerability
 
