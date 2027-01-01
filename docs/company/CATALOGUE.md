@@ -1,20 +1,41 @@
-# Product catalogue — Coastal Alpine Tech (public)
+# Product catalogue — Coastal Alpine Tech Limited (public)
 
-**Purpose:** Public-safe beachhead map only.  
-**Updated:** 14 September 2026
+**Purpose:** Public product map, aligned with the CAT websites.  
+**Updated:** 2 January 2027
 
-Public GitHub is **posture-only**. Deep platform role maps, private repository inventories, runtime module names, deploy fabrics, and live social-care URLs are **not published** here.
+Public GitHub is **posture-only**. Private repository inventories, runtime module names, and deploy fabrics are **not published** here.
 
-## Public beachheads (named)
+## Four products
 
-| Brand | Public surface | Note |
-|-------|----------------|------|
-| **Byte Size Kai** | [Byte-Size-Kai](https://github.com/fivepanelhat/Byte-Size-Kai) | Agritech product intent. Horowhenua Mana Kai is **pilot / tests context only**. |
-| **Sprintit AI** | [sprintit-ai.md](../public/sprintit-ai.md) | Public commercial entry (run). Methods and prices private. |
-| **Safe NZ AI / governance** | [SAFE_NZ_AI.md](../../SAFE_NZ_AI.md) · [cat-sovereign-governance-layer.md](../public/cat-sovereign-governance-layer.md) | Governance posture. |
+| Product | Label | What it is |
+| --- | --- | --- |
+| **CAT Skill Packs** | Limited Pilot | Ready-made AI workflows for common business jobs, where the AI drafts and your staff approve. |
+| **CAT Agent Harness** | Limited Pilot | The control layer that makes sure AI work is checked, approved by a person and recorded. |
+| **CAT Stack** | Limited Pilot | Where your AI runs: on your own hardware, on site, or on Catalyst Cloud in Hamilton. |
+| **Alba** | R&D | A voice assistant for handling enquiries, currently in research and development. |
 
-Platform components, domain portals, Founder OS internals, and companion runtimes stay on the **commercial / private** track under written agreement.
+SprintIT and MintIT are steps in how you work with CAT, not extra products. CAT OS is part of CAT Agent Harness.
 
-**Canonical hardware class (posture):** Raspberry Pi–class edge compute with optional NPU acceleration. Exact BOMs stay private.
+## Five public skill packs
 
-No public dollar prices. No claimed fleets, mandates, or certifications unless a published evidence pack exists.
+All five are Limited Pilot, available self-service or guided:
+
+- Enquiry and Front Desk
+- NZ Governance
+- Web Launch and Discovery
+- Sovereign Compute Readiness
+- Edge Starter
+
+Catalogue: [skills.coastalalpinetech.co.nz/packs.html](https://skills.coastalalpinetech.co.nz/packs.html)
+
+## Byte Size Kai
+
+[Byte Size Kai](https://github.com/fivepanelhat/Byte-Size-Kai) is our agritech example under edge AI. Prototype only; no published demos; not a live farm fleet.
+
+## Pricing and booking
+
+Current NZD prices (excl. GST) are published at [skills.coastalalpinetech.co.nz/licensing-and-delivery.html](https://skills.coastalalpinetech.co.nz/licensing-and-delivery.html).
+
+[Book a 30-minute scoping call](https://coastalalpinetech.co.nz/enquire.html#book).
+
+No claimed fleets, mandates, or certifications unless a published evidence pack exists.

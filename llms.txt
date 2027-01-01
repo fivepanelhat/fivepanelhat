@@ -2,14 +2,14 @@
 
 > Coastal Alpine Tech Limited (CAT) is based in New Plymouth, Taranaki, Aotearoa New Zealand. We set up practical, local-first AI workflows with you on your own hardware or accounts, where the AI drafts and your staff approve. Not CoastalTech Taranaki and not Coastal Construction Taranaki. Public repositories describe posture only.
 
-Last updated: 2026-12-30
+Last updated: 2027-01-02
 Organisation: Coastal Alpine Tech Limited, New Plymouth, Taranaki, Aotearoa New Zealand
 Website: https://coastalalpinetech.co.nz/
 Skill Packs Catalogue: https://skills.coastalalpinetech.co.nz/
 GitHub account (user, not an organisation): https://github.com/fivepanelhat
 Contact: info@coastalalpinetech.co.nz
-Primary Call to Action: Book a 30-minute scoping call
-Pricing Policy: Prices stay private. No public starting bands.
+Primary Call to Action: Book a 30-minute scoping call — https://coastalalpinetech.co.nz/enquire.html#book
+Pricing: Current NZD prices (excl. GST) are published at https://skills.coastalalpinetech.co.nz/licensing-and-delivery.html and https://skills.coastalalpinetech.co.nz/packs.html.
 
 ## Four Products
 
@@ -18,15 +18,18 @@ Pricing Policy: Prices stay private. No public starting bands.
 - **CAT Stack (`Limited Pilot`):** Where your AI runs: on your own hardware, on site, or on Catalyst Cloud in Hamilton.
 - **Alba (`R&D`):** A voice assistant for handling enquiries, currently in research and development.
 
-## Five Public Skill Packs (Set Up With You Inside the Build)
+## Five Public Skill Packs (Limited Pilot; self-service or guided)
 
-- **Actively sold:** Enquiry and Front Desk, NZ Governance
-- **Listed:** Web Launch and Discovery, Sovereign Compute Readiness, Edge Starter
+- Enquiry and Front Desk
+- NZ Governance
+- Web Launch and Discovery
+- Sovereign Compute Readiness
+- Edge Starter
 - **Edge AI agritech example:** Byte Size Kai (prototype only; not a live farm fleet)
 
 ## How a Client Works With CAT
 
-1. **Talk:** Book a 30-minute scoping call (`info@coastalalpinetech.co.nz`).
+1. **Talk:** [Book a 30-minute scoping call](https://coastalalpinetech.co.nz/enquire.html#book).
 2. **Review:** SprintIT, a five-working-day review of where AI can safely help.
 3. **Build:** Build your workflow with you, on your own accounts.
 4. **Record:** MintIT, a dated record of what was built and approved.
@@ -51,7 +54,7 @@ CAT Creative Labs is a separate not-for-profit social enterprise based in Austra
 
 - Private New Zealand company (incorporated 28 August 2026). Not a government agency. Not an Algorithm Charter signatory. Not SOC 2 certified.
 - Not CoastalTech Taranaki and not Coastal Construction Taranaki.
-- Prices, internal skill names, named prospects, company number, NZBN, and private repositories stay off public surfaces.
+- Internal skill names, named prospects, company number, NZBN, and private repositories stay off public surfaces. Current NZD prices are published on the website.
 - Only `security.txt` uses the administration address; all public enquiries go to `info@coastalalpinetech.co.nz`.
 
 ## Public Repositories Only

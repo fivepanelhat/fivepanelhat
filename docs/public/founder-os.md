@@ -2,7 +2,7 @@
 
 **Organisation:** Coastal Alpine Tech  
 **Public name:** Founder OS  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Pre-seed. Public files are evaluation posture. Context packs are commercial-track.
 
 ## One-line role
@@ -17,7 +17,7 @@ Coastal Alpine Tech is a Safe NZ AI business: Founder OS drafts and prepares und
 
 - Draft/prepare only. Humans file via their own sessions. No agent files at Companies Office or IRD.
 - Not legal, financial, tax, or cultural advice.
-- No public price list.
+- Current NZD prices (excl. GST) are published at [skills.coastalalpinetech.co.nz/licensing-and-delivery.html](https://skills.coastalalpinetech.co.nz/licensing-and-delivery.html).
 - Role names may appear as **role cards only**; procedures stay commercial-track.
 
 Private repository URLs, skill procedures, jurisdiction packs, and install matrices stay commercial-track / private.

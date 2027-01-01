@@ -1,6 +1,6 @@
 # Architecture
 
-**Updated:** 4 October 2026
+**Updated:** 2 January 2027
 **Stage:** Pre-seed. One company. One governance layer. One public prototype.
 **Rule:** A box label is a maturity label, not a certification. Nothing here is Production or Pilot.
 
@@ -10,9 +10,9 @@ Other names are aliases, not extra products.
 | --- | --- |
 | Coastal Alpine Tech Limited | The company. |
 | CAT Sovereign Governance Layer | The layer. Architecture only. |
-| Byte Size Kai | The public prototype. Simulated twin. No named pilot. |
+| Byte Size Kai | The public prototype. Prototype only; no published demos. |
 | Safe NZ AI | Operating description of the company. Not a badge. |
-| Sprintit, MintIT | Commercial entry names for the same layer. Methods and prices stay private. |
+| Sprintit, MintIT | Commercial entry names for the same layer. Methods stay private. Current NZD prices (excl. GST) are published on the website. |
 | Kiwi Edge | Stack posture. Not a separate product and not a bill of materials. |
 | Founder OS | Internal portfolio map. Not a public product. |
 

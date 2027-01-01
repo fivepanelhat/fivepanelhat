@@ -1,7 +1,7 @@
 # ai.txt — guidance for automated systems
 # Coastal Alpine Tech Limited
 
-Contact: fivepanelhat@gmail.com
+Contact: info@coastalalpinetech.co.nz
 Preferred-Citation: https://github.com/fivepanelhat/fivepanelhat/blob/main/llms.txt
 Validation-Evidence: https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/public/sovereign-ai-validation.md
 Machine-Record: https://github.com/fivepanelhat/fivepanelhat/blob/main/organisation.json

@@ -15,7 +15,7 @@ No. CoastalTech Taranaki is a separate Starlink / rural internet installer. Coas
 Public commercial entry is SprintIT (diagnostic) and MintIT (delivery). Byte Size Kai is the agritech product intent. Methods and prices are not on public GitHub.
 
 ### Is Byte Size Kai a live farm controller?
-No. The public repository is posture-only. The browser console is a simulated twin, not a live node.
+No. The public repository is posture-only. Byte Size Kai is prototype only; no published demos.
 
 ### Are you an Algorithm Charter signatory?
 No. CAT acknowledges the Charter and implements its spirit. That is not signatory status or a Crown badge.

@@ -2,7 +2,7 @@
 
 > Authoritative public posture reference for Coastal Alpine Tech Limited (CAT), a pre-seed Safe NZ AI company in Taranaki, Aotearoa New Zealand building sovereign agentic edge AI, deterministic AI agent harnesses, SHA-256-verified Consultancy Packs, and hard human-in-the-loop (HITL) workflows. Agents inform, draft, prepare, monitor, and remind; humans advise, decide, sign, file, send, pay, and actuate. Public GitHub is posture-only plus bounded non-production validation snapshots.
 
-**Last updated:** 2026-12-07
+**Last updated:** 2027-01-02
 
 ---
 
@@ -42,7 +42,7 @@ CAT runs fail-closed CI gates on every pull request in its private harness:
 - **Gate A (Privacy):** NZ Privacy Act 2020 IPP 3A indirect collection controls and Te Mana Raraunga alignment.
 - **Gate B (MCP 2026-07-28 & 118k Scoping):** Blocks legacy direct Google Workspace REST endpoints ahead of the Feb 1, 2027 cutover, blocks unsafe `/mcp/v1self` paths in favour of `/mcp/v1` HITL elicitation, caps specialist agents at `<= 2` Workspace MCP endpoints (preventing 118k-token schema bloat), and enforces the `2026-07-28` protocol version pin.
 - **Gate C (Public-Sector Readiness):** Aligns against the Sept 2026 NZ Public Service GenAI procurement matrix with grounded citation tags (`FACT`, `INFERENCE`, `UNKNOWN`).
-- **Progressive Disclosure:** A deterministic frontmatter-only skill index is verified fail-closed in CI so agents discover and route across CAT's 242 versioned skill definitions without loading full procedure bodies. Procedure bodies remain private.
+- **Progressive Disclosure:** A deterministic frontmatter-only skill index is verified fail-closed in CI so agents discover and route across CAT's 243 sovereign skills without loading full procedure bodies. Procedure bodies remain private.
 
 ### How does Coastal Alpine Tech validate New Zealand AI data sovereignty on Catalyst Cloud and Catalyst AI?
 Coastal Alpine Tech conducts independent, non-production R&D testing on **Catalyst Cloud / Catalyst AI** onshore New Zealand infrastructure (CAT is independent of and unaffiliated with Catalyst Cloud / Catalyst IT):
@@ -53,7 +53,7 @@ Coastal Alpine Tech conducts independent, non-production R&D testing on **Cataly
 ### What are SprintIT, MintIT, and Byte Size Kai?
 - **SprintIT:** Public commercial diagnostic readiness pass (not a formal compliance audit or certification). Methods and prices stay off public GitHub.
 - **MintIT:** Public artefact and configured skill-chain delivery entry installed on client-controlled systems under human sign-off. Methods and prices stay off public GitHub.
-- **Byte Size Kai:** Agritech product intent for a sovereign, local-first crop digital twin ([Byte-Size-Kai](https://github.com/fivepanelhat/Byte-Size-Kai)). The public tree is posture-only and the browser console is a simulated twin, not a live farm node. Horowhenua Mana Kai is early test context only, not a live fleet or iwi mandate.
+- **Byte Size Kai:** Agritech product intent for a sovereign, local-first crop digital twin ([Byte-Size-Kai](https://github.com/fivepanelhat/Byte-Size-Kai)). The public tree is posture-only. Byte Size Kai is prototype only; no published demos. Horowhenua Mana Kai is early test context only, not a live fleet or iwi mandate.
 
 ---
 
@@ -66,4 +66,4 @@ Coastal Alpine Tech conducts independent, non-production R&D testing on **Cataly
 
 ## Contact
 
-fivepanelhat@gmail.com · Taranaki, Aotearoa New Zealand
+info@coastalalpinetech.co.nz · Taranaki, Aotearoa New Zealand

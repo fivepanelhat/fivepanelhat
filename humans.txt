@@ -2,7 +2,7 @@
 Founder: the Founder
 Company: Coastal Alpine Tech Limited
 Place: Taranaki, Aotearoa New Zealand
-Contact: fivepanelhat@gmail.com
+Contact: info@coastalalpinetech.co.nz
 GitHub: https://github.com/fivepanelhat
 
 /* SITE */

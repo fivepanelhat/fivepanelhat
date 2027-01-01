@@ -13,9 +13,9 @@ Practical, local-first AI set up with you on your own hardware or accounts, wher
 
 **Agents inform, draft, prepare, monitor, and remind. Humans advise, sign, file, send, pay, and deploy.**
 
-**[Book a 30-minute scoping call](mailto:info@coastalalpinetech.co.nz?subject=Book%20a%2030-minute%20scoping%20call)** · **[Website](https://coastalalpinetech.co.nz/)** · **[Skill Packs](https://skills.coastalalpinetech.co.nz/)** · **[Harness posture](./docs/HARNESS_POSTURE.md)** · **[Sovereign AI validation](./docs/public/sovereign-ai-validation.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[llms.txt](./llms.txt)** · **[organisation.json](./organisation.json)**
+**[Book a 30-minute scoping call](https://coastalalpinetech.co.nz/enquire.html#book)** · **[Website](https://coastalalpinetech.co.nz/)** · **[Skill Packs](https://skills.coastalalpinetech.co.nz/)** · **[Harness posture](./docs/HARNESS_POSTURE.md)** · **[Sovereign AI validation](./docs/public/sovereign-ai-validation.md)** · **[Trust Center](./TRUST_CENTER.md)** · **[llms.txt](./llms.txt)** · **[organisation.json](./organisation.json)**
 
-Public GitHub is **posture-only**. Prices, methods, internal skill names, named prospects, and private repository inventories stay off public surfaces.
+Public GitHub is **posture-only**. Methods, internal skill names, named prospects, and private repository inventories stay off public surfaces. Current NZD prices (excl. GST) are published on the website.
 
 ---
 
@@ -29,16 +29,19 @@ Public GitHub is **posture-only**. Prices, methods, internal skill names, named 
 | **Alba** | R&D | A voice assistant for handling enquiries, currently in research and development. |
 
 - **CAT OS** is part of **CAT Agent Harness** (not a separate fifth platform).
-- **Byte Size Kai** ([fivepanelhat/Byte-Size-Kai](https://github.com/fivepanelhat/Byte-Size-Kai)) is our agritech example under edge AI (prototype / simulated twin only; not a live farm fleet).
+- **Byte Size Kai** ([fivepanelhat/Byte-Size-Kai](https://github.com/fivepanelhat/Byte-Size-Kai)) is our agritech example under edge AI (prototype only; no published demos; not a live farm fleet).
 
 ---
 
 ## Five Public Skill Packs
 
-Skill packs are **set up with you** inside a build on your own accounts — never sold as unsupported self-service downloads.
+All five public skill packs are **Limited Pilot**, available self-service or guided.
 
-- **Actively sold:** **Enquiry and Front Desk**, **NZ Governance**
-- **Listed:** **Web Launch and Discovery**, **Sovereign Compute Readiness**, **Edge Starter**
+- **Enquiry and Front Desk**
+- **NZ Governance**
+- **Web Launch and Discovery**
+- **Sovereign Compute Readiness**
+- **Edge Starter**
 
 Browse the catalogue at [skills.coastalalpinetech.co.nz](https://skills.coastalalpinetech.co.nz/).
 
@@ -50,13 +53,13 @@ SprintIT and MintIT are steps in how you work with CAT, not separate products:
 
 | Step | What happens |
 | :--- | :--- |
-| **1. Talk** | **Book a 30-minute scoping call** (`info@coastalalpinetech.co.nz`) |
+| **1. Talk** | **[Book a 30-minute scoping call](https://coastalalpinetech.co.nz/enquire.html#book)** |
 | **2. Review** | **SprintIT**, a five-working-day review of where AI can safely help |
 | **3. Build** | Build your workflow with you, on your own accounts |
 | **4. Record** | **MintIT**, a dated record of what was built and approved |
 | **5. Support** | Ongoing support |
 
-Prices stay private and are scoped after the call.
+Current NZD prices (excl. GST) are published at [skills.coastalalpinetech.co.nz/licensing-and-delivery.html](https://skills.coastalalpinetech.co.nz/licensing-and-delivery.html) and [skills.coastalalpinetech.co.nz/packs.html](https://skills.coastalalpinetech.co.nz/packs.html).
 
 ---
 
@@ -75,6 +78,23 @@ When you agree in writing, your AI can run on Catalyst Cloud in Hamilton, New Ze
 CAT Creative Labs is a separate not-for-profit social enterprise based in Australia and New Zealand that coordinates public art projects, working alongside Coastal Alpine Tech Limited. No charity registration or tax-status claims are made. Enquiries: `info@coastalalpinetech.co.nz`.
 
 ---
+
+## Standards and terms
+
+Permanent standards:
+
+- [CAT-SD-001 Budgets](https://skills.coastalalpinetech.co.nz/standards/cat-sd-001.html)
+- [CAT-SD-002 Verification](https://skills.coastalalpinetech.co.nz/standards/cat-sd-002.html)
+- [CAT-SD-003 Local Records](https://skills.coastalalpinetech.co.nz/standards/cat-sd-003.html)
+- [CAT-SD-004 Design Lock](https://skills.coastalalpinetech.co.nz/standards/cat-sd-004.html)
+
+Customer terms:
+
+- [Terms of Sale](https://coastalalpinetech.co.nz/terms.html)
+- [Skill Licence](https://coastalalpinetech.co.nz/licence.html)
+- [Privacy Notice](https://coastalalpinetech.co.nz/privacy.html)
+
+This repository remains proprietary. See [LICENSE](./LICENSE).
 
 ## Public Surfaces & Discovery
 

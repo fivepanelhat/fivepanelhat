@@ -1,7 +1,7 @@
 # Trust Center — Coastal Alpine Tech
 
 **Public-facing posture for customers, partners, investors, and regulators.**  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Pre-seed. Design targets and published controls — not a certification, audit opinion, or Crown endorsement.
 
 ## Our commitment
@@ -24,7 +24,7 @@ Pre-seed. External audit, formal certification, and large-scale deployment claim
 
 ## Contact
 
-fivepanelhat@gmail.com · Taranaki, Aotearoa New Zealand
+info@coastalalpinetech.co.nz · Taranaki, Aotearoa New Zealand
 
 **Trust is earned through transparent controls, not marketing claims.** We publish what we have and are honest about what is still in progress.
 
