@@ -1,6 +1,6 @@
 # Agent fleet — public posture
 
-**Updated:** 14 September 2026
+**Updated:** 2 January 2027
 
 Portable HITL and anti-hallucination policy for this public landing repo.
 

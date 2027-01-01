@@ -1,7 +1,7 @@
 # Company Brain — Coastal Alpine Tech
 
 **Purpose:** Public posture pointer only.  
-**Updated:** 14 September 2026
+**Updated:** 2 January 2027
 
 Operating detail for founders and agents (priorities, claim ceilings, product routing, weekly pulse) is **not published** on public GitHub.
 

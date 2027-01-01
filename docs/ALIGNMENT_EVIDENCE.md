@@ -1,7 +1,7 @@
 # Alignment Evidence — public posture
 
 **Organisation:** Coastal Alpine Tech  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only. Not a scorecard pack, certification, or audit opinion.
 
 ## Purpose
@@ -27,7 +27,7 @@ Public language for partners and funders stays stage-honest: **designed in accor
 - [Safe NZ AI](../SAFE_NZ_AI.md)  
 - [Trust Center](../TRUST_CENTER.md)  
 - [Compliance](../COMPLIANCE.md)  
-- [Government acknowledgements](../GOVERNMENT_ACKNOWLEDGEMENTS.md)  
+- [Compliance](../COMPLIANCE.md)  
 - [CATALOGUE](./company/CATALOGUE.md)
 
 Scorecards, alignment metrics, MVS gap plans, and private alignments libraries stay commercial-track or private.

@@ -3,7 +3,7 @@
 **Coastal Alpine Tech Limited**  
 Taranaki, Aotearoa New Zealand  
 **Page type:** Public operating description for partners, agencies, iwi organisations, and the public  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Stage:** Pre-seed. Published posture and design controls — not a certification, audit opinion, or Crown endorsement.
 
 Coastal Alpine Tech is a **Safe NZ AI** business. Every product workflow sits on the **CAT Sovereign Governance Layer** before a model is allowed to inform a decision or actuate a tool. Agents draft. Humans decide.
@@ -48,7 +48,7 @@ Full public page (posture stub): [`docs/public/cat-sovereign-governance-layer.md
 
 ## Te Mana Raraunga
 
-Te Mana Raraunga is the Māori Data Sovereignty Network. CAT does not speak for the Network, for iwi, or for hapū. CAT treats the published principles as an **operating overlay** on every data path that may carry Māori, community, whenua, or kai-related data. Data in those settings is treated as **taonga**, not as a free training input.
+Te Mana Raraunga is the Māori Data Sovereignty Network. CAT does not speak for the Network, for iwi, or for hapū. CAT treats the published principles as an **operating overlay** on every data path that may carry Māori, community, whenua, or kai-related data. Data in those settings is treated as **taonga**, not as an unrestricted training input.
 
 Principle-by-principle design methods stay commercial-track. Where a project would touch iwi, hapū, marae, or whenua data, CAT’s own rule is **HITL plus cultural review readiness** before the work proceeds. That review is not performed by a model.
 
@@ -107,7 +107,7 @@ Standing policies cannot bypass high-impact, cultural, health, or irreversible a
 | This page (`SAFE_NZ_AI.md`) | Front-door operating description |
 | [CAT Sovereign Governance Layer](./docs/public/cat-sovereign-governance-layer.md) | Named product layer (posture) |
 | [Safe NZ AI (docs/public)](./docs/public/safe-nz-ai.md) | Mirror / crawler copy |
-| [Government acknowledgements](./GOVERNMENT_ACKNOWLEDGEMENTS.md) | Instrument list |
+| [Compliance](./COMPLIANCE.md) | Instrument list |
 | [Algorithm Charter acknowledgement](./docs/public/algorithm-charter-for-aotearoa-new-zealand.md) | Charter spirit page |
 | [Governance](./GOVERNANCE.md) · [HITL](./HITL_GATEWAY.md) · [Compliance](./COMPLIANCE.md) · [Trust Center](./TRUST_CENTER.md) | Controls (posture) |
 | [Sprintit AI](./docs/public/sprintit-ai.md) | Public entry |

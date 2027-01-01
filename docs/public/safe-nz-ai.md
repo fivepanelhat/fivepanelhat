@@ -5,7 +5,7 @@
 **Organisation:** Coastal Alpine Tech  
 **Location:** Taranaki, Aotearoa New Zealand  
 **Page type:** Crawler / historic public copy. The root `SAFE_NZ_AI.md` is now the page for agency and iwi conversations.  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Stage:** Pre-seed. Design targets and published controls — not a certification.
 
 Coastal Alpine Tech is a **Safe NZ AI business**: every product workflow is built on published **governance layers** before a model is allowed to inform a decision or actuate a tool.
@@ -46,6 +46,6 @@ Named stack layer (posture stub): [`cat-sovereign-governance-layer.md`](./cat-so
 - [CAT Sovereign Governance Layer](./cat-sovereign-governance-layer.md)
 - [Sprintit AI](./sprintit-ai.md)
 - [Algorithm Charter acknowledgement](./algorithm-charter-for-aotearoa-new-zealand.md)
-- [Government acknowledgements](../../GOVERNMENT_ACKNOWLEDGEMENTS.md)
+- [Compliance](../../COMPLIANCE.md)
 - [Trust Center](../../TRUST_CENTER.md)
 - [llms.txt](../../llms.txt)

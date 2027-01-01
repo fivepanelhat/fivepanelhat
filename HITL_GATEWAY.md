@@ -1,7 +1,7 @@
 # HITL Gateway — Human-in-the-Loop posture
 
 **Organisation:** Coastal Alpine Tech  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only. Integration methods and gate matrices are commercial-track.
 
 ## Core principle (non-negotiable)

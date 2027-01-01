@@ -1,6 +1,6 @@
 # Agent Constitution — public notice
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only.
 
 The enforceable Agent Constitution (commitments, refusals, cultural gates, and enforcement wiring) is **commercial-track / private**.

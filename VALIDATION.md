@@ -1,6 +1,6 @@
 # Validation path
 
-**Updated:** 6 December 2026
+**Updated:** 2 January 2027
 **Stage:** Pre-seed. Proprietary. Not an open-source project.
 
 Public GitHub is a posture surface. It is not external validation.

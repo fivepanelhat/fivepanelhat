@@ -1,7 +1,7 @@
 # Weaver — multi-tenant edge mesh
 
 **Organisation:** Coastal Alpine Tech  
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only. Early release.
 
 ## One-line role

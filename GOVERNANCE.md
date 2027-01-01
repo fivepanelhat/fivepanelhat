@@ -2,7 +2,7 @@
 
 **Company:** Coastal Alpine Tech Limited  
 **Stage:** Pre-seed (Taranaki, Aotearoa New Zealand)  
-**Last updated:** 14 September 2026  
+**Last updated:** 2 January 2027  
 **Status:** Public posture only.
 
 ## Core autonomy ceiling (non-negotiable)

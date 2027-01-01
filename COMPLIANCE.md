@@ -1,7 +1,7 @@
 # COMPLIANCE.md
 
 **Coastal Alpine Tech Limited**  
-Last updated: 14 September 2026  
+Last updated: 2 January 2027  
 **Status:** Public posture / alignment evidence. Not a compliance certificate, audit report, or legal advice.
 
 ## Fleet mandatory posture
@@ -33,4 +33,4 @@ International standards and regional framework mapping detail stay commercial-tr
 - [Trust Center](./TRUST_CENTER.md)  
 - [Safe NZ AI](./SAFE_NZ_AI.md)  
 - [Governance](./GOVERNANCE.md)  
-- [Government acknowledgements](./GOVERNMENT_ACKNOWLEDGEMENTS.md)
+- [Safe NZ AI](./SAFE_NZ_AI.md)

@@ -1,6 +1,6 @@
 # Red team report — public notice
 
-**Updated:** 14 September 2026  
+**Updated:** 2 January 2027  
 **Status:** Public posture only.
 
 Detailed red-team scopes, bypass rates, isolation test narratives, and residual-risk matrices are **not published** on public GitHub.

@@ -1,7 +1,7 @@
 # Context layer — commercial depth behind public posture
 
 **Organisation:** Coastal Alpine Tech  
-**Updated:** 26 August 2026  
+**Updated:** 2 January 2027  
 **Status:** Primary commercial income surface. Public repos stay posture-only.
 
 ## 1. One-line role
@@ -37,7 +37,7 @@ Why: competitors must not adopt or undercut the context layer from public GitHub
 |---|---|
 | Public | You can see how we govern AI. The working playbooks are licensed, not scraped. |
 | Investors | Defensibility sits in context, not in README architecture diagrams. Public repos are the shop window. |
-| Partners | Evaluation posture is free to read. Delivery packs are contracted. |
+| Partners | Evaluation posture is published to read. Delivery packs are contracted. |
 | Customers | The sprint and the stack are real; the detailed worksheets arrive under agreement. |
 
 ## 6. What we will not say
@@ -49,4 +49,4 @@ Why: competitors must not adopt or undercut the context layer from public GitHub
 ## 7. Canonical URL
 
 - This page: `docs/public/context-layer.md`  
-- Decision record: [docs/UPDATES.md — Context layer push](https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/UPDATES.md#25-august-2026--context-layer-push)
+- Decision record: [docs/UPDATES.md — Context layer push](https://github.com/fivepanelhat/fivepanelhat/blob/main/docs/UPDATES.md)

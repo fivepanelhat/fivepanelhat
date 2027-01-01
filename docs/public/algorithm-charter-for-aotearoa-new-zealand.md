@@ -1,7 +1,7 @@
 # Algorithm Charter for Aotearoa New Zealand — Coastal Alpine Tech acknowledgement
 
 **Organisation:** Coastal Alpine Tech  
-**Updated:** 26 August 2026  
+**Updated:** 2 January 2027  
 **Status:** Acknowledgement of a public-sector instrument. Not a signatory certificate.
 
 Coastal Alpine Tech is a **Safe NZ AI business**. It **acknowledges the Algorithm Charter for Aotearoa New Zealand** and **voluntarily implements its spirit**. It is a private company and is **not a signatory**.
@@ -10,7 +10,7 @@ Official Charter: https://data.govt.nz/use-data/data-ethics/government-algorithm
 
 Official PDF: https://data.govt.nz/assets/data-ethics/algorithm/Algorithm-Charter-2020_Final-English-1.pdf
 
-Canonical company text: [`GOVERNMENT_ACKNOWLEDGEMENTS.md`](../../GOVERNMENT_ACKNOWLEDGEMENTS.md)  
+Canonical company text: [`COMPLIANCE.md`](../../COMPLIANCE.md)  
 CAT Sovereign Governance Layer: [`cat-sovereign-governance-layer.md`](./cat-sovereign-governance-layer.md)  
 Machine index: [`/llms.txt`](../../llms.txt)
 
